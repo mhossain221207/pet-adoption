@@ -58,6 +58,6 @@ Route::middleware(['auth'])->group(function () {
     // This MUST match the route name used in the Blade form
     Route::post('/adopt/{pet}', [AdoptionController::class, 'store'])->name('adopt.pet');
 });
-
+// Testing Jira connection
 // 4. Authentication Routes (Login, Register, etc.)
 require __DIR__.'/auth.php';
